@@ -9,6 +9,7 @@ editing `~/.zshrc` edits `zsh/zshrc` here. Commit and push as usual.
 | `zsh/`  | `~/.zshrc`, `~/.zshenv`                       |
 | `tmux/` | `~/.tmux.conf`                                |
 | `nvim/` | `~/.config/nvim` (Neovim 0.12+, aliases `v`, `vim`) |
+| `rex/`  | `~/.config/rex` (Rex terminal: `init.lua`, `scripts/`) |
 | `mise/` | `~/.config/mise/config.toml` (global tools)   |
 
 Everything is declared in [`mise.toml`](mise.toml): the `[dotfiles]` mapping,
@@ -50,6 +51,10 @@ Things `mise bootstrap` does not cover:
   versions on `cd`. Run `mise install` in a project the first time.
 - **nvim:** nothing to do. On the first start lazy.nvim installs the plugins
   and Mason the language servers and formatters (Node must be available).
+- **Rex:** not on Homebrew, so install it from
+  [superlogical.com/rex](https://www.superlogical.com/rex/). `mise bootstrap`
+  links `~/.config/rex`; choose Reload Config in Rex (or restart it) to pick
+  it up.
 - **Casks from third-party taps:** `brew install --cask simpel/tap/ruler`.
 - **SSH and git config:** `~/.ssh/config`, the SSH keys and `~/.gitconfig`
   are not in this repo. Set them up as described under
